@@ -1,39 +1,39 @@
- GNU AFFERO 通用公共许可证
- 第 3 版,2007 年 11 月 19 日
+                    GNU AFFERO GENERAL PUBLIC LICENSE
+                       Version 3, 19 November 2007
 
- 版权所有（C）2007 自由软件基金会 <https://fsf。org/>
- 每个人都可以逐字复制和分发
- 此许可文件,但不允许更改。
+ Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+ Everyone is permitted to copy and distribute verbatim copies
+ of this license document, but changing it is not allowed.
 
- 序言
+                            Preamble
 
- GNU Affero 通用公共许可证是一个免费的版权许可证
-软件和其他类型的工作,专门设计用于确保
-在网络服务器软件方面与社区合作。
+  The GNU Affero General Public License is a free, copyleft license for
+software and other kinds of works, specifically designed to ensure
+cooperation with the community in the case of network server software.
 
- 大多数软件和其他实际工作的许可证都是设计的
-剥夺您分享和更改作品的自由。相比之下,
-我们的通用公共许可证旨在保证您的自由
-共享并更改程序的所有版本——以确保其保持免费
-为所有用户提供软件。
+  The licenses for most software and other practical works are designed
+to take away your freedom to share and change the works.  By contrast,
+our General Public Licenses are intended to guarantee your freedom to
+share and change all versions of a program--to make sure it remains free
+software for all its users.
 
- 当我们谈论自由软件时,我们指的是自由,而不是
-价格。我们的通用公共许可证旨在确保您
-有自由分发免费软件副本（并收费
-如果您愿意）,您可以接收源代码,或者如果您愿意,可以获取它
-想要它,你可以更改软件或在新软件中使用它的部分内容
-免费程序,并且您知道您可以做这些事情。
+  When we speak of free software, we are referring to freedom, not
+price.  Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or use pieces of it in new
+free programs, and that you know you can do these things.
 
- 使用我们通用公共许可证的开发人员保护您的权利
-有两个步骤:(1)声明软件的版权,(2)提供
-此许可证授予您复制、分发的合法许可
-和/或修改软件。
+  Developers that use our General Public Licenses protect your rights
+with two steps: (1) assert copyright on the software, and (2) offer
+you this License which gives you legal permission to copy, distribute
+and/or modify the software.
 
- 捍卫所有用户自由的第二个好处是
-在程序的替代版本中所做的改进,如果他们
-得到广泛使用,可供其他开发人员使用
-包含。许多自由软件的开发者都感到振奋,
-对由此产生的合作感到鼓舞。然而,在这种情况下
+  A secondary benefit of defending all users' freedom is that
+improvements made in alternate versions of the program, if they
+receive widespread use, become available for other developers to
+incorporate.  Many developers of free software are heartened and
+encouraged by the resulting cooperation.  However, in the case of
 software used on network servers, this result may fail to come about.
 The GNU General Public License permits making a modified version and
 letting the public access it on a server without ever releasing its
